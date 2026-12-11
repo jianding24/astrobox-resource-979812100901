@@ -1,0 +1,126 @@
+{
+  "item": {
+    "id": "979812100901",
+    "restype": "watchface",
+    "name": "旅行喵伴",
+    "description": "小咪有自己的旅行计划。摸摸它，替它备好行囊，等它从旅途中寄回手绘明信片。收到的明信片可以挂在小屋相框里，也可以设成拍立得表盘。\n\n双击暖窝进入小屋：楼上摸猫，楼下备行囊，出门还能逛庭院、收猫草、招待来客和拆来信。暖窝、庭院、拍立得三套表盘随心切换；点顶部胶囊打开灵动岛，可查看来信、访客等提示并进入设置。息屏也会显示小咪在家、出门、来信等状态。",
+    "preview": [
+      "media/preview-01.webp",
+      "media/preview-02.webp",
+      "media/preview-03.webp",
+      "media/preview-04.webp",
+      "media/preview-05.webp",
+      "media/preview-06.webp",
+      "media/preview-07.webp",
+      "media/preview-08.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "A_WU",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "喵伴交流群",
+      "url": "https://qm.qq.com/q/nL1rGRAXi8",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-pro-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-pro10-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-rw-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-band9-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-band10-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-band10-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-band11-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-band11-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
