@@ -9,6 +9,8 @@
       "media/preview-02.webp",
       "media/preview-03.webp",
       "media/preview-04.webp",
+      "media/preview-round466.webp",
+      "media/preview-round480.webp",
       "media/preview-05.webp",
       "media/preview-06.webp",
       "media/preview-07.webp",
@@ -31,6 +33,61 @@
     }
   ],
   "downloads": {
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/TravelMiaoban-round480-1.0.0.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        }
+      ]
+    },
     "xmb9p": {
       "version": "1.0.0",
       "file_name": "downloads/TravelMiaoban-pro-1.0.0.face",
