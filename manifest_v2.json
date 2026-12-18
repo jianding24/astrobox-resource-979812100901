@@ -33,146 +33,198 @@
     }
   ],
   "downloads": {
-    "xmws4": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
-        {
-          "version": "1.0.0",
-          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
-        }
-      ]
-    },
-    "xmws4xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
-        {
-          "version": "1.0.0",
-          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
-        }
-      ]
-    },
-    "xmws441": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
-        {
-          "version": "1.0.0",
-          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
-        }
-      ]
-    },
-    "xmws541": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
-        {
-          "version": "1.0.0",
-          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
-        }
-      ]
-    },
-    "xmws5": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-round480-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
-        {
-          "version": "1.0.0",
-          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
-        }
-      ]
-    },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-pro-1.0.0.face",
-      "versionCode": 65536,
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-pro-1.0.1.face",
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
-        }
-      ]
-    },
-    "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-pro10-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
+        },
         {
-          "version": "1.0.0",
-          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
-        }
-      ]
-    },
-    "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-rw-1.0.0.face",
-      "versionCode": 65536,
-      "updatelogs": [
-        {
-          "version": "1.0.0",
-          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
         }
       ]
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-band9-1.0.0.face",
-      "versionCode": 65536,
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-band9-1.0.1.face",
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
         }
       ]
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-band10-1.0.0.face",
-      "versionCode": 65536,
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-band10-1.0.1.face",
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-band10-1.0.0.face",
-      "versionCode": 65536,
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-band10-1.0.1.face",
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
         }
       ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-band11-1.0.0.face",
-      "versionCode": 65536,
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-band11-1.0.1.face",
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/TravelMiaoban-band11-1.0.0.face",
-      "versionCode": 65536,
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-band11-1.0.1.face",
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-rw-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-pro10-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "旅行喵伴首发。收集明信片和旅行珍品，体验暖窝、庭院与拍立得表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.1",
+      "file_name": "downloads/TravelMiaoban-round480-1.0.1.face",
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "圆屏版本首发。支持暖窝、庭院与拍立得表盘，收到的明信片可以挂进相框或设为表盘。"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
         }
       ]
     }
