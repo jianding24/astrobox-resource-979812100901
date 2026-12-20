@@ -34,9 +34,9 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-pro-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-pro-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -45,13 +45,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmb9": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-band9-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-band9-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -60,13 +64,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmb10": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-band10-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-band10-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -75,13 +83,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-band10-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-band10-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -90,13 +102,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmb11": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-band11-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-band11-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -105,13 +121,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-band11-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-band11-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -120,13 +140,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-rw-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-rw-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -135,13 +159,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-pro10-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-pro10-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -150,13 +178,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmws4": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -165,13 +197,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmws4xring": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -180,13 +216,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmws441": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -195,13 +235,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmws541": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-round466-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-round466-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -210,13 +254,17 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     },
     "xmws5": {
-      "version": "1.0.1",
-      "file_name": "downloads/TravelMiaoban-round480-1.0.1.face",
-      "versionCode": 65537,
+      "version": "1.0.2",
+      "file_name": "downloads/TravelMiaoban-round480-1.0.2.face",
+      "versionCode": 65538,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -225,6 +273,10 @@
         {
           "version": "1.0.1",
           "content": "修复息屏恢复后旅行迟迟未结算的问题。备好行囊后，亮屏会按原计划补算当趟旅行及来信。"
+        },
+        {
+          "version": "1.0.2",
+          "content": "修复小咪预定出发后，重新打开表盘时偶尔报错的问题。"
         }
       ]
     }
